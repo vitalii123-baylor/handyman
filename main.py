@@ -38,7 +38,7 @@ If multiple things are requested, call multiple tools and combine the results in
 
 def print_agent_response(response):
     messages = response["messages"]
-
+    print(messages)
     print("\n===== AGENT TRACE =====\n")
 
     for msg in messages:
@@ -73,7 +73,7 @@ def main():
     conversation = []
 
     while True:
-        user_input = input("> ")
+        user_input = input("User >> ")
 
         if user_input.lower() in ["quit", "exit", "bye"]:
             print("Goodbye.")

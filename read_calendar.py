@@ -41,11 +41,11 @@ def main():
         "location": "Customer Address Here",
         "description": "Ceiling fan installation quote and service visit.",
         "start": {
-            "dateTime": "2026-03-23T13:00:00-05:00",
+            "dateTime": "2026-03-24T13:00:00-05:00",
             "timeZone": "America/Chicago",
         },
         "end": {
-            "dateTime": "2026-03-23T14:00:00-05:00",
+            "dateTime": "2026-03-24T14:00:00-05:00",
             "timeZone": "America/Chicago",
         },
     }
