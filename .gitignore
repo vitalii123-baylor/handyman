@@ -1,4 +1,7 @@
-.venv/
+venv/
 .env
 *.json
-token
+token.pickle
+__pycache__/
+.vscode/
+.idea/
